@@ -1,0 +1,12 @@
+-- Types of Data Structures --
+
+Linear Data Structures: data is arranged sequentially/linearly
+-Array: collection of items of the same data type
+-Linked List: a chain of nodes, each of which contains a data field and reference to the next node
+-Stack: follows the Last-In-First-Out structure, so the last element added is the first to be removed
+-Queue: follows the First-In-First-Out structure, so the first element added is the first to be removed
+
+Non-Linear Data Structures: data is arranged hierarchically
+-Tree: consists of nodes with parent-child relationships, with only one path between the root and a given node
+-Graph: consists of vertices as data-storing nodes and edges showing the relationships between nodes
+-Heap: a tree data structure where each parent node has two children nodes of greater or equal value
